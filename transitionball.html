@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Animation</title>
+
+    <style>
+        .child {
+            width: 200px;
+            height: 200px;
+            background-color: yellow;
+            border: 2px solid green;
+            border-radius: 50%;
+
+            position: absolute;
+
+            animation: animation1 5s 2s infinite;
+            animation-fill-mode: forwards;
+        }
+
+        @keyframes animation1 {
+            0% {
+                top: 0px;
+                left: 0px;
+                background-color: yellow;
+            }
+
+            20% {
+                top: 500px;
+                left: 150px;
+                background-color: brown;
+            }
+
+            40% {
+                top: 0px;
+                left: 250px;
+                background-color: green;
+            }
+
+            60% {
+                top: 500px;
+                left: 350px;
+                background-color: red;
+            }
+
+            80% {
+                top: 0px;
+                left: 450px;
+                background-color: blue;
+            }
+
+            100% {
+                top: 250px;
+                left: 250px;
+                background-color: aqua;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="child">Box 1</div>
+</body>
+</html>

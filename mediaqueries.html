@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Media Queries and Gradients</title>
+
+    <style>
+
+        /* For Mobile Screen */
+        @media only screen and (max-width: 500px) {
+
+            body {
+                background-color: blue;
+                font-size: 4vw;
+            }
+
+            #para1 {
+                height: 200px;
+                width: 200px;
+                background-image: radial-gradient(red, blue, green);
+                border-radius: 50%;
+            }
+        }
+
+        /* For Tablet Screen */
+        @media only screen and (min-width: 501px) and (max-width: 700px) {
+
+            body {
+                height: 300px;
+                width: 300px;
+                background-color: yellow;
+                font-size: 6vw;
+            }
+
+            #para2 {
+                height: 200px;
+                width: 200px;
+                background-image: linear-gradient(to bottom, yellow, green);
+            }
+        }
+
+        /* For Laptop Screen */
+        @media only screen and (min-width: 701px) and (max-width: 900px) {
+
+            body {
+                background-color: green;
+                font-size: 8vw;
+            }
+
+            #para3 {
+                height: 200px;
+                width: 200px;
+                background-image: conic-gradient(pink, black, green);
+                border-radius: 50%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <p>Hello Group G5</p>
+
+    <div id="para1">This is a div container</div>
+
+    <div id="para2">This is a div 2</div>
+
+    <div id="para3">This is div 3</div>
+
+    <picture>
+        <source srcset="webtechnology.jpg">
+        <img src="webtechnology.jpg" alt="Web Technology">
+    </picture>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Transition</title>
+
+    <style>
+
+        .div1 {
+            height: 200px;
+            width: 200px;
+            background-color: yellow;
+            border: 2px solid red;
+
+            /* Transition Properties */
+            transition: width 10s ease-in-out 3s;
+        }
+
+        .div1:hover {
+            width: 500px;
+            /* height: 500px; */
+            /* transform: rotate(45deg); */
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="div1">Box 1</div>
+
+</body>
+</html>
